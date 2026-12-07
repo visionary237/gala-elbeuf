@@ -1,19 +1,19 @@
 # Gala d'Elbeuf · liens balisés et mise en ligne
 
-Remplacer `{DOMAINE-THREEKINGSTARS}` par le domaine réel une fois confirmé.
+Domaine : threekingstars.com
 
 | Canal | URL |
 |---|---|
-| Meta Ads · création affiche (habitants) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=meta&utm_medium=paid_social&utm_campaign=gala_elbeuf_2026&utm_content=affiche` |
-| Meta Ads · création film (sport et inclusion) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=meta&utm_medium=paid_social&utm_campaign=gala_elbeuf_2026&utm_content=film#pierre-mickael` |
-| Meta Ads · création rappel | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=meta&utm_medium=paid_social&utm_campaign=gala_elbeuf_2026&utm_content=rappel` |
-| Facebook organique · programme (fans, licenciés) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=programme#programme` |
-| Facebook organique · horaires (parents) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=horaires#boxe-educative` |
-| Facebook organique · portraits (proches du club) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=portraits#boxeurs` |
-| Facebook organique · film (relais associatifs) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=film#pierre-mickael` |
-| Clubs de boxe (messages, groupes) | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=clubs&utm_medium=referral&utm_campaign=gala_elbeuf_2026&utm_content=relais_club#programme` |
-| Relais associatifs handicap/inclusion | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=associations&utm_medium=referral&utm_campaign=gala_elbeuf_2026&utm_content=relais_asso#pierre-mickael` |
-| QR code affiche papier | `https://{DOMAINE-THREEKINGSTARS}/gala-elbeuf/?utm_source=qr&utm_medium=print&utm_campaign=gala_elbeuf_2026&utm_content=affiche` |
+| Meta Ads · création affiche (habitants) | `https://threekingstars.com/gala-elbeuf/?utm_source=meta&utm_medium=paid_social&utm_campaign=gala_elbeuf_2026&utm_content=affiche` |
+| Meta Ads · création film (sport et inclusion) | `https://threekingstars.com/gala-elbeuf/?utm_source=meta&utm_medium=paid_social&utm_campaign=gala_elbeuf_2026&utm_content=film#pierre-mickael` |
+| Meta Ads · création rappel | `https://threekingstars.com/gala-elbeuf/?utm_source=meta&utm_medium=paid_social&utm_campaign=gala_elbeuf_2026&utm_content=rappel` |
+| Facebook organique · programme (fans, licenciés) | `https://threekingstars.com/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=programme#programme` |
+| Facebook organique · horaires (parents) | `https://threekingstars.com/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=horaires#boxe-educative` |
+| Facebook organique · portraits (proches du club) | `https://threekingstars.com/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=portraits#boxeurs` |
+| Facebook organique · film (relais associatifs) | `https://threekingstars.com/gala-elbeuf/?utm_source=facebook&utm_medium=organic_social&utm_campaign=gala_elbeuf_2026&utm_content=film#pierre-mickael` |
+| Clubs de boxe (messages, groupes) | `https://threekingstars.com/gala-elbeuf/?utm_source=clubs&utm_medium=referral&utm_campaign=gala_elbeuf_2026&utm_content=relais_club#programme` |
+| Relais associatifs handicap/inclusion | `https://threekingstars.com/gala-elbeuf/?utm_source=associations&utm_medium=referral&utm_campaign=gala_elbeuf_2026&utm_content=relais_asso#pierre-mickael` |
+| QR code affiche papier | `https://threekingstars.com/gala-elbeuf/?utm_source=qr&utm_medium=print&utm_campaign=gala_elbeuf_2026&utm_content=affiche` |
 
 ## Mise en ligne
 
