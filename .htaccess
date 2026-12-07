@@ -1,0 +1,18 @@
+# Accueil de threekingstars.com : renvoie vers la page du gala (les UTM sont conservés)
+RewriteEngine On
+RewriteRule ^$ /gala-elbeuf/ [R=302,L]
+
+# Fichiers internes du dépôt non accessibles en ligne
+<FilesMatch "\.(md|gitignore)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
+
+# Cache navigateur des médias et polices
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

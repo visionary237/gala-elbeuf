@@ -5,7 +5,7 @@ Site statique : `index.html` + `assets/` (images, vidéos, polices hébergées l
 
 ## Déploiement Hostinger (Git)
 hPanel → Avancé → Git → dépôt `https://github.com/visionary237/gala-elbeuf.git`, branche `main`,
-dossier d'installation `gala-elbeuf` → page servie sur `https://threekingstars.com/gala-elbeuf/`.
+racine `public_html` (le dépôt contient déjà le dossier `gala-elbeuf/`) → page servie sur `https://threekingstars.com/gala-elbeuf/`.
 Déploiement automatique : copier l'URL du webhook Hostinger dans GitHub → Settings → Webhooks.
 
 ## Réglages
