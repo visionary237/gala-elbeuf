@@ -263,10 +263,9 @@ a{color:var(--mv)}
 <style>
 .pgrid{display:grid;gap:36px;margin-top:34px}
 @media(min-width:900px){.pgrid{grid-template-columns:1.05fr .95fr;align-items:center}}
-.pmh-ph{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;max-width:440px;width:100%;margin:0 auto;background:radial-gradient(50% 40% at 50% 12%,rgba(230,212,250,.6),transparent 70%),radial-gradient(80% 25% at 50% 100%,rgba(123,69,201,.6),transparent 70%),linear-gradient(180deg,#2a1838,#0d0b11 80%);box-shadow:0 0 0 1px rgba(167,122,200,.35),0 30px 80px rgba(0,0,0,.6),0 0 80px rgba(123,69,201,.25)}
-.pmh-ph img{position:absolute;left:0;bottom:0;width:100%;height:97%;object-fit:contain;object-position:50% 100%;filter:drop-shadow(0 0 1px rgba(255,255,255,.4)) drop-shadow(0 0 30px rgba(167,122,200,.6))}
-.pmh-ph::before{z-index:2}
-.pmh-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 78%,rgba(13,11,17,.7))}
+.pmh-ph{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;max-width:440px;width:100%;margin:0 auto;background:#000;box-shadow:0 0 0 1px rgba(167,122,200,.35),0 30px 80px rgba(0,0,0,.6),0 0 80px rgba(123,69,201,.25)}
+.pmh-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;filter:contrast(1.15) saturate(.85) brightness(.95)}
+.pmh-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(13,11,17,.9))}
 .fact{border-left:3px solid var(--mv);padding:4px 0 4px 16px;margin:24px 0 6px;font-size:18px}
 .vbtn{display:flex;align-items:center;gap:14px;margin-top:22px;padding:12px 16px 12px 12px;border-radius:14px;background:var(--card);box-shadow:0 0 0 1px var(--line);color:var(--iv);font:inherit;cursor:pointer;width:100%;text-align:left}
 .vbtn .pl{flex:none;width:52px;height:52px;border-radius:50%;background:var(--act);display:grid;place-items:center}
@@ -277,7 +276,7 @@ a{color:var(--mv)}
 </style>
 <section class="band" id="pierre-mickael" aria-labelledby="pmh-t">
   <div class="wrap pgrid">
-    <div class="pmh-ph"><img src="assets/pmh-real-cut.webp" width="632" height="1500" alt="Pierre-Mickaël Hugues à l'entraînement, gants aux poings, avec ses deux prothèses de jambe" loading="lazy"></div>
+    <div class="pmh-ph"><img src="assets/pierre-mickael-hugues.webp" width="1152" height="1588" alt="Pierre-Mickaël Hugues en garde sur le ring, gants aux poings, sa prothèse de jambe visible" loading="lazy"></div>
     <div>
       <p class="eyebrow">Invité d'honneur</p>
       <h2 id="pmh-t">Pierre-Mickaël Hugues, pionnier de la boxe, monte sur le ring à Elbeuf.</h2>
